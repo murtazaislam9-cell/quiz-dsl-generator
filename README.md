@@ -140,19 +140,19 @@ option, empty option, etc.).
 
 ```
 src/ru/quizgen/
-├── Main.java                 — CLI entry point.
-├── model/                    — Quiz, QuizMeta, Question, Option, QuestionType.
+├── Main.java                 — CLI entry point
+├── model/                    — Quiz, QuizMeta, Question, Option, QuestionType
 ├── parser/
-│   ├── DslParser.java        — recursive-descent DSL parser.
+│   ├── DslParser.java        — recursive-descent DSL parser
 │   └── DslParseException.java
 └── render/
-    └── HtmlGenerator.java    — Gson serialisation + HTML/JS template.
-test/ru/quizgen/              — tests (mini test harness, no dependencies).
-examples/                     — sample input and generated output.
-lib/gson-2.10.1.jar           — Gson dependency.
-screenshots/                  — screenshots for this README.
-build.sh / build.bat          — build script.
-test.sh                       — test runner.
+    └── HtmlGenerator.java    — Gson serialisation + HTML/JS template
+test/ru/quizgen/              — tests (mini test harness, no dependencies)
+examples/                     — sample input and generated output
+lib/gson-2.10.1.jar           — Gson dependency
+screenshots/                  — screenshots for this README
+build.sh / build.bat          — build script
+test.sh                       — test runner
 ```
 
 ## Known Limitations
